@@ -1,2 +1,2 @@
-# Smart Store 
+# Online Store
 My first Git project.
